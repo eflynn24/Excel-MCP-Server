@@ -1,4 +1,4 @@
-# MCP Server + Local LLM (Ollama)
+# MCP Server + Local LLM
 
 A local AI system that enables **LLMs to interact with Excel workbooks through the Model Context Protocol (MCP)**.
 
