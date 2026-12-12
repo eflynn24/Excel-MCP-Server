@@ -22,12 +22,6 @@ Tool Result → LLM → User
 
 The LLM handles request interpretation and tool selection, while Python performs the actual Excel operations.
 
-## Architecture
-
-<img width="1000" alt="MCP Server + Local LLM Architecture" src="https://github.com/user-attachments/assets/35ff84d6-5aa2-49e0-b79f-dd706bd912d5" />
-
-<img width="1000" alt="MCP Excel Tool Flow" src="https://github.com/user-attachments/assets/759ee0e8-d2fe-4f17-9acd-239174f16d41" />
-
 ## Features
 
 * 🧠 Local LLM inference with Ollama
